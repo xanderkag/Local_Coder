@@ -1,0 +1,2 @@
+"""LocalBrain server prototype."""
+

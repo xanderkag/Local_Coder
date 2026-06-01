@@ -1,0 +1,40 @@
+# LocalBrain — конфиг Continue.dev для VS Code.
+# Устанавливается в ~/.continue/config.yaml.
+# Всё локально через тот же Ollama (localhost:11434). API-моделей здесь нет —
+# эскалация в API делается в Aider (CLI), а не в IDE-помощнике.
+name: LocalBrain Local Assistant
+version: 0.0.1
+schema: v1
+
+models:
+  # Самая сильная локальная coding-модель для чата/edit.
+  - name: Qwen3 Coder 30B (chat/edit)
+    provider: ollama
+    model: qwen3-coder:30b
+    roles:
+      - chat
+      - edit
+      - apply
+
+  # Чат по коду и inline-правки — основная 14B.
+  - name: Qwen2.5 Coder 14B (chat/edit)
+    provider: ollama
+    model: qwen2.5-coder:14b
+    roles:
+      - chat
+      - edit
+      - apply
+
+  # Автокомплит — лёгкая 7B: быстрый отклик важнее "ума".
+  - name: Qwen2.5 Coder 7B (autocomplete)
+    provider: ollama
+    model: qwen2.5-coder:7b
+    roles:
+      - autocomplete
+
+context:
+  - provider: code
+  - provider: diff
+  - provider: terminal
+  - provider: files
+  - provider: folder

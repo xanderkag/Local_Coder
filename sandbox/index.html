@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LocalBrain Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-label="Calculator">
+      <section class="calculator" aria-label="Web calculator">
+        <div class="build-label">Codex red build</div>
+        <div class="display" aria-live="polite">
+          <div id="expression" class="expression">0</div>
+          <div id="result" class="result">0</div>
+        </div>
+
+        <div class="keypad">
+          <button class="key utility" data-action="clear">AC</button>
+          <button class="key utility" data-action="backspace">⌫</button>
+          <button class="key utility" data-action="percent">%</button>
+          <button class="key operator" data-operator="/">÷</button>
+
+          <button class="key" data-number="7">7</button>
+          <button class="key" data-number="8">8</button>
+          <button class="key" data-number="9">9</button>
+          <button class="key operator" data-operator="*">×</button>
+
+          <button class="key" data-number="4">4</button>
+          <button class="key" data-number="5">5</button>
+          <button class="key" data-number="6">6</button>
+          <button class="key operator" data-operator="-">−</button>
+
+          <button class="key" data-number="1">1</button>
+          <button class="key" data-number="2">2</button>
+          <button class="key" data-number="3">3</button>
+          <button class="key operator" data-operator="+">+</button>
+
+          <button class="key zero" data-number="0">0</button>
+          <button class="key" data-action="decimal">.</button>
+          <button class="key equals" data-action="equals">=</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

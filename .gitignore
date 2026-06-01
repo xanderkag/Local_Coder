@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local runtime state
+localbrain_server/localbrain.sqlite3
+
+# Aider local history
+/.aider*
+/sandbox/.aider*
+
+# Keep sandbox as regular project files in this repo, not as nested git metadata.
+sandbox/.git/
+sandbox/.git.localbrain-bak/
